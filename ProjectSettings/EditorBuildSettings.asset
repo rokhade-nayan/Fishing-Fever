@@ -1,0 +1,15 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes: []
+  m_configObjects:
+    Niantic.Lightship.AR.LightshipSettings: {fileID: 11400000, guid: 9e1828a002bf1e542bfb5f3172743ea6, type: 2}
+    UnityEditor.XR.ARCore.ARCoreSettings: {fileID: 11400000, guid: 474f0f7ad8f4d25459d57654e1b8ee05, type: 2}
+    UnityEditor.XR.ARKit.ARKitSettings: {fileID: 11400000, guid: dbfcd41b5b9010d419795bff2ffe764c, type: 2}
+    com.unity.xr.arfoundation.simulation_settings: {fileID: 11400000, guid: 011f1a79a2a1b0041ae342a7fcfedef9, type: 2}
+    com.unity.xr.magicleap.magic_leap_settings: {fileID: 11400000, guid: d65478008facfdb43ac3d54aa360dd39, type: 2}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 0ff61e12c95abcc4a8f14585c609ed97, type: 2}
+    com.unity.xr.openxr.settings4: {fileID: 11400000, guid: 8fcf386d4e7c9da4bb03a849388e10cf, type: 2}
